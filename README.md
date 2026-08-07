@@ -1,6 +1,6 @@
 ## Hi, I'm Sagarika 👋
 
-Software Engineer based in Seattle · Java · Spring Boot · Node.js · Python · AWS · Agentic AI
+Software Engineer based in San Francisco Bay Area · Java · Spring Boot · Node.js · Python · AWS · Agentic AI
 
 Currently building at **KeelWorks Foundation** — Node.js REST APIs and 
 event-driven notification services for an open-source LMS.
