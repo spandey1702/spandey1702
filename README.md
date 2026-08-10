@@ -1,17 +1,14 @@
 ## Hi, I'm Sagarika 👋
 
-Software Engineer based in San Francisco Bay Area · Java · Spring Boot · Node.js · Python · AWS · Agentic AI
+I'm a software engineer who works across the stack, from production backend systems to full-stack web apps, with a growing focus on AI and agentic tooling. Lately I've been building things that give LLMs real tool-use and hold them to production standards, like CodeAgent, a multi-agent pipeline I shipped as an MCP server, and Stacksplain, a CLI on the Claude API that grounds its fixes in your actual code. Before the AI work I spent a few years on Java Spring Boot microservices and full-stack delivery, so I care as much about reliability and debugging as I do about shipping something new.
 
-Currently building at **KeelWorks Foundation** — Node.js REST APIs and 
-event-driven notification services for an open-source LMS.
+Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 
-Previously:
-- Cut API latency **83%** (1,200ms → 200ms) via Redis caching @ Aeone Platforms
-- Shipped Java Spring Boot microservices for **Fortune 500 B2B payroll** clients 
-  processing 30,000+ transactions/cycle @ Alight Solutions
-- Contributed **PR #900** to Google's Agent2Agent (A2A) Java SDK
+### Past Experience
 
----
+- **Aeone Platforms** — Software Engineer (Backend)
+- **Alight Solutions** — Software Engineer · Java / Spring Boot microservices
+- **LTI Mindtree** — Software Engineer · Java / JUnit / TDD
 
 ### Featured Projects
 
