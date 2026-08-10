@@ -17,9 +17,10 @@ Previously:
 
 | Project | What it does | Stack |
 |---|---|---|
-| [CodeAgent](https://github.com/spandey1702/CodeAgent) | 5-agent autonomous coding pipeline published as MCP server on PyPI · `uvx codeagent-mcp` | Python · Gemini · MCP |
-| [Stacksplain](https://github.com/spandey1702/Stacksplain) | Paste any stack trace, get a plain-English explanation + fix · `pip install stacksplain` | Python · Gemini · Click |
 | [HomeVault](https://github.com/spandey1702/HomeVault) | 44 Terraform-managed AWS resources across 2 AZs · zero manual provisioning | Java · Spring Boot · Terraform · AWS ECS |
+| [Stacksplain](https://github.com/spandey1702/Stacksplain) | Paste any stack trace, get a plain-English explanation + grounded fix · `pip install stacksplain` | Python · Claude API · CLI |
+| [CodeAgent](https://github.com/spandey1702/CodeAgent) | 5-agent autonomous coding pipeline published as MCP server on PyPI · `uvx codeagent-mcp` | Python · Gemini · MCP |
+| [Credit Card Fraud Detection](https://github.com/spandey1702/Credit-Card-Fraud-Detection) | Fraud detection on ~370K transactions · Random Forest + neural net, precision/recall on imbalanced data | Python · scikit-learn · Pandas |
 | [FoodCamp](https://github.com/spandey1702/FoodCamp) | ResNet-50 fine-tuned on Food-101 · 93% food photo classification accuracy | Python · FastAPI · PyTorch · React |
 
 ---
@@ -46,8 +47,13 @@ Previously:
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 **AI / ML**  
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-000000?style=flat)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white)
 
 ---
 
@@ -62,6 +68,4 @@ Previously:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sagarika-p-8881ab114/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sagarikapandey1702@gmail.com)
-[![PyPI](https://img.shields.io/badge/PyPI-CodeAgent-3775A9?style=flat&logo=pypi&logoColor=white)](https://pypi.org/project/codeagent-mcp/)
-
-📍 Seattle, WA · Open to on-site, hybrid, or remote · Will relocate across the US
+📍 San Francisco Bay Area · Open to on-site, hybrid, or remote · Will relocate across the US
