@@ -16,7 +16,7 @@ Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 |---|---|---|
 | [HomeVault](https://github.com/spandey1702/HomeVault) | 44 Terraform-managed AWS resources across 2 AZs · zero manual provisioning | Java · Spring Boot · Terraform · AWS ECS |
 | [Stacksplain](https://github.com/spandey1702/Stacksplain) | Paste any stack trace, get a plain-English explanation + grounded fix · `pip install git+https://github.com/spandey1702/Stacksplain` | Python · Claude API · CLI |
-| [CodeAgent](https://github.com/spandey1702/CodeAgent) | 5-agent autonomous coding pipeline published as MCP server on PyPI · `uvx codeagent-mcp` | Python · Gemini · MCP |
+| [CodeAgent](https://github.com/spandey1702/CodeAgent) | MCP server that writes Python, runs real pytest on it, and only deploys once review and tests pass · `uvx --from git+https://github.com/spandey1702/CodeAgent codeagent` | Python · Claude API · MCP |
 | [Credit Card Fraud Detection](https://github.com/spandey1702/Credit-Card-Fraud-Detection) | Fraud detection on ~370K transactions · Random Forest + neural net, precision/recall on imbalanced data | Python · scikit-learn · Pandas |
 | [FoodCamp](https://github.com/spandey1702/FoodCamp) | ResNet-50 fine-tuned on Food-101 · 93% food photo classification accuracy | Python · FastAPI · PyTorch · React |
 
