@@ -18,7 +18,7 @@ Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 | [Stacksplain](https://github.com/spandey1702/Stacksplain) | Paste any stack trace, get a plain-English explanation + grounded fix · `pip install git+https://github.com/spandey1702/Stacksplain` | Python · Claude API · CLI |
 | [CodeAgent](https://github.com/spandey1702/CodeAgent) | MCP server that writes Python, runs real pytest on it, and only deploys once review and tests pass · `uvx --from git+https://github.com/spandey1702/CodeAgent codeagent` | Python · Claude API · MCP |
 | [Credit Card Fraud Detection](https://github.com/spandey1702/Credit-Card-Fraud-Detection) | Fraud detection on ~370K transactions · Random Forest + neural net, precision/recall on imbalanced data | Python · scikit-learn · Pandas |
-| [FoodCamp](https://github.com/spandey1702/FoodCamp) | ResNet-50 fine-tuned on Food-101 · 93% food photo classification accuracy | Python · FastAPI · PyTorch · React |
+| [FoodCamp](https://github.com/spandey1702/FoodCamp) | Restaurants post surplus food, nearby camps claim it on a map · ResNet-50 photo scan to identify the dish | Python · FastAPI · PyTorch · React |
 
 ---
 
