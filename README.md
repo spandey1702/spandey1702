@@ -6,7 +6,7 @@ Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 
 ### Past Experience
 
-- **Aeone Platforms** — Software Engineer (Backend)
+- **Aeone Platforms** — Software Engineer Intern(Backend)
 - **Alight Solutions** — Software Engineer · Java / Spring Boot microservices
 - **LTI Mindtree** — Software Engineer · Java / JUnit / TDD
 
@@ -65,4 +65,4 @@ Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sagarika-p-8881ab114/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sagarikapandey1702@gmail.com)
-📍 San Francisco Bay Area · Open to on-site, hybrid, or remote · Will relocate across the US
+📍 Bellevue, WA · Open to on-site, hybrid, or remote · Will relocate across the US
