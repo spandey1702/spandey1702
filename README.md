@@ -2,13 +2,12 @@
 
 I'm a software engineer who works across the stack, from production backend systems to full-stack web apps, with a growing focus on AI and agentic tooling. Lately I've been building things that give LLMs real tool-use and hold them to production standards, like CodeAgent, a multi-agent pipeline I shipped as an MCP server, and Stacksplain, a CLI on the Claude API that grounds its fixes in your actual code. Before the AI work I spent a few years on Java Spring Boot microservices and full-stack delivery, so I care as much about reliability and debugging as I do about shipping something new.
 
-Currently at **KeelWorks Foundation** · Open to SDE roles across the US
+Currently at **Keelworks Foundation** · Open to SDE roles across the US
 
 ### Past Experience
 
-- **Aeone Platforms** — Software Engineer Intern(Backend)
-- **Alight Solutions** — Software Engineer · Java / Spring Boot microservices
-- **LTI Mindtree** — Software Engineer · Java / JUnit / TDD
+- **Aeone Platforms Inc.** · Software Engineer Intern (Backend)
+- **Alight Solutions** · Software Engineer · Java / Spring Boot microservices
 
 ### Featured Projects
 
@@ -64,5 +63,5 @@ Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sagarika-p-8881ab114/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sagarikapandey1702@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pandeysagarika9@gmail.com)
 📍 Bellevue, WA · Open to on-site, hybrid, or remote · Will relocate across the US
