@@ -14,7 +14,7 @@ Currently at **KeelWorks Foundation** · Open to SDE roles across the US
 
 | Project | What it does | Stack |
 |---|---|---|
-| [HomeVault](https://github.com/spandey1702/HomeVault) | 44 Terraform-managed AWS resources across 2 AZs · zero manual provisioning | Java · Spring Boot · Terraform · AWS ECS |
+| [HomeVault](https://github.com/spandey1702/HomeVault) | Family inventory app with shared households and expiry alerts · Spring Boot API on ECS Fargate, infra in Terraform | Java · Spring Boot · Terraform · AWS ECS |
 | [Stacksplain](https://github.com/spandey1702/Stacksplain) | Paste any stack trace, get a plain-English explanation + grounded fix · `pip install git+https://github.com/spandey1702/Stacksplain` | Python · Claude API · CLI |
 | [CodeAgent](https://github.com/spandey1702/CodeAgent) | MCP server that writes Python, runs real pytest on it, and only deploys once review and tests pass · `uvx --from git+https://github.com/spandey1702/CodeAgent codeagent` | Python · Claude API · MCP |
 | [Credit Card Fraud Detection](https://github.com/spandey1702/Credit-Card-Fraud-Detection) | Card fraud classification · Random Forest + neural net | Python · scikit-learn · Pandas |
